@@ -1,9 +1,8 @@
 import { Module } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
-
-import { ProductoEntity } from '@entities/producto.entity';
-import { ProductoController } from './producto.controller';
 import { ProductoService } from './producto.service';
+import { ProductoController } from './producto.controller';
+import { ProductoEntity } from '../../database/entities/producto.entity'; 
 
 @Module({
   imports: [TypeOrmModule.forFeature([ProductoEntity])],
